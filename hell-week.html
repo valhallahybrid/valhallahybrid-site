@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hell Week — Valhalla Hybrid | 5 Days. 900 XP. Earn Your Rank.</title>
+<meta name="description" content="Free 5-day hybrid training challenge. Strength, running and conditioning. Jan 12–16, 2027. Download Valhalla Hybrid on Android and earn your rank.">
+<style>
+  :root{--bg:#0a0908;--panel:#141210;--gold:#c9a227;--gold2:#e8c85a;--text:#f2ead8;--muted:#b8ab8d;--line:#2b2519}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:Georgia,'Times New Roman',serif;line-height:1.55}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px 110px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+  .brand{letter-spacing:.28em;font-size:13px;color:var(--gold2);text-transform:uppercase}
+  .date{font-size:13px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+  .hero{text-align:center;padding:72px 24px 52px;margin-top:18px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(rgba(10,9,8,.72),rgba(10,9,8,.92)),url('assets/join/hero-bg-v2.jpg') center/cover}
+  .kicker{letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-size:12px;margin-bottom:18px}
+  h1{font-size:clamp(44px,9vw,84px);line-height:1.02;text-transform:uppercase;font-weight:700}
+  h1 .gold{color:var(--gold2)}
+  .sub{max-width:620px;margin:22px auto 0;color:var(--muted);font-size:18px}
+  .countdown{display:flex;gap:10px;justify-content:center;margin:34px 0 8px;flex-wrap:wrap}
+  .cd{background:var(--panel);border:1px solid var(--line);border-radius:10px;min-width:76px;padding:12px 8px}
+  .cd b{display:block;font-size:30px;color:var(--gold2)}
+  .cd span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+  .cta{display:inline-block;margin-top:26px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#171204;font-family:Arial,sans-serif;font-weight:700;font-size:17px;text-decoration:none;padding:16px 34px;border-radius:10px}
+  .cta:hover{filter:brightness(1.07)}
+  .free{margin-top:12px;color:var(--muted);font-size:14px}
+  .free b{color:var(--gold2)}
+  section{padding:42px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(26px,5vw,38px);text-transform:uppercase;margin-bottom:14px}
+  h2 .gold{color:var(--gold2)}
+  p.lead{color:var(--muted);max-width:680px}
+  .days{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+  .day{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .day .n{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+  .day h3{margin:8px 0 4px;font-size:20px;text-transform:uppercase}
+  .day .xp{color:var(--gold2);font-family:Arial,sans-serif;font-weight:700}
+  .day p{color:var(--muted);font-size:14px;margin-top:6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:24px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .card h3{color:var(--gold2);margin-bottom:8px;font-size:18px}
+  .card p{color:var(--muted);font-size:15px}
+  .steps{counter-reset:step;margin-top:20px;display:grid;gap:12px}
+  .step{display:flex;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .step::before{counter-increment:step;content:counter(step);font-size:26px;color:var(--gold2);font-weight:700;min-width:34px;text-align:center}
+  .step p{color:var(--muted)}
+  .step b{color:var(--text)}
+  details{border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-top:10px;background:var(--panel)}
+  summary{cursor:pointer;font-weight:700}
+  details p{color:var(--muted);margin-top:10px}
+  .ios{text-align:center}
+  .ios a{color:var(--gold2)}
+  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px;text-align:center}
+  .sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(10,9,8,.94);border-top:1px solid var(--line);padding:12px 16px;text-align:center;backdrop-filter:blur(6px)}
+  .sticky a{display:inline-block;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#171204;font-family:Arial,sans-serif;font-weight:700;text-decoration:none;padding:13px 30px;border-radius:10px}
+  .sticky small{display:block;color:var(--muted);margin-top:6px;font-family:Arial,sans-serif}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">Valhalla Hybrid</div>
+    <div class="date">Jan 12–16, 2027</div>
+  </header>
+
+  <div class="hero">
+    <div class="kicker">The free 5-day hybrid challenge</div>
+    <h1>Hell Week<br><span class="gold">5 Days. 900 XP.</span><br>Earn Your Rank.</h1>
+    <p class="sub">Strength, running and conditioning in one progression system. Five missions, one squad, no shortcuts. Download the app, complete your prep missions, and show up on January 12 ready.</p>
+    <div class="countdown" aria-label="Countdown to Hell Week">
+      <div class="cd"><b id="cd-d">–</b><span>Days</span></div>
+      <div class="cd"><b id="cd-h">–</b><span>Hours</span></div>
+      <div class="cd"><b id="cd-m">–</b><span>Minutes</span></div>
+      <div class="cd"><b id="cd-s">–</b><span>Seconds</span></div>
+    </div>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.valhallahybr.app&amp;referrer=utm_source%3Dhellweek_lp%26utm_medium%3Dlanding%26utm_campaign%3Dhellweek2027">Download Free on Google Play</a>
+    <p class="free"><b>Free entry. No card required.</b> Android available now · iPhone version in development</p>
+  </div>
+
+  <section>
+    <h2>Five missions. <span class="gold">One standard.</span></h2>
+    <p class="lead">Every completed mission earns XP and moves you up the ranks — from Recruit toward Einherjar. Finish all five days and the Final is worth double.</p>
+    <div class="days">
+      <div class="day"><div class="n">Day 1 · Jan 12</div><h3>Cardio</h3><div class="xp">+150 XP</div><p>Build the engine. Set the tone for the week.</p></div>
+      <div class="day"><div class="n">Day 2 · Jan 13</div><h3>Conditioning</h3><div class="xp">+150 XP</div><p>Work capacity under fatigue. Keep moving.</p></div>
+      <div class="day"><div class="n">Day 3 · Jan 14</div><h3>Strength</h3><div class="xp">+150 XP</div><p>Heavy work, done with intent.</p></div>
+      <div class="day"><div class="n">Day 4 · Jan 15</div><h3>Power</h3><div class="xp">+150 XP</div><p>Explosive output when the legs are tired.</p></div>
+      <div class="day"><div class="n">Day 5 · Jan 16</div><h3>The Final</h3><div class="xp">+300 XP</div><p>Everything you have left. Earn the badge.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Built for hybrid athletes. <span class="gold">Scaled for everyone.</span></h2>
+    <div class="grid">
+      <div class="card"><h3>Strength + Running</h3><p>Stop choosing between muscle and endurance. The Hybrid Track combines lifting, running and conditioning into one structured progression.</p></div>
+      <div class="card"><h3>XP, Ranks &amp; Medals</h3><p>Consistency becomes visible. Complete missions, earn XP, unlock medals and climb from Recruit through the ranks.</p></div>
+      <div class="card"><h3>Discipline Path</h3><p>Seven lessons on the mindset behind the training — the operating system that keeps you showing up when motivation fades.</p></div>
+      <div class="card"><h3>Every Level Welcome</h3><p>Missions include scaling options so beginners and experienced athletes can attack the same week at their own level.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How to enter</h2>
+    <div class="steps">
+      <div class="step"><p><b>Download Valhalla Hybrid</b> free on Google Play and create your account.</p></div>
+      <div class="step"><p><b>Complete your prep missions</b> so you arrive on January 12 ready, not rusty.</p></div>
+      <div class="step"><p><b>Attack Hell Week</b> from January 12–16. Check in daily, earn your 900 XP, and claim your rank.</p></div>
+    </div>
+    <p style="text-align:center"><a class="cta" href="https://play.google.com/store/apps/details?id=com.valhallahybr.app&amp;referrer=utm_source%3Dhellweek_lp%26utm_medium%3Dlanding%26utm_campaign%3Dhellweek2027">Start Free — Get the App</a></p>
+  </section>
+
+  <section>
+    <h2>Questions, answered</h2>
+    <details><summary>Is Hell Week really free?</summary><p>Yes. Entry to Hell Week and the prep missions is free and no card is required. After the event, continuing in the full Hybrid Track is optional with a premium subscription — the price is always shown in the app before any purchase.</p></details>
+    <details><summary>Do I need experience to start?</summary><p>No. Missions include scaling options for different levels. Train at the level that challenges you without breaking form, and stop if you feel pain or discomfort.</p></details>
+    <details><summary>Is there an iPhone version?</summary><p>Valhalla Hybrid is available on Android today. The iOS version is in development — message us on Instagram to join the iPhone waitlist and we will tell you when it launches.</p></details>
+    <details><summary>What happens after Day 5?</summary><p>You keep your XP, rank and badge. From there you can continue into the Hybrid Track — Block 1 builds your foundation over 13 weeks — and decide if premium is right for you.</p></details>
+    <details><summary>Who built Valhalla Hybrid?</summary><p>Rui Bueno, hybrid performance coach and founder of Valhalla Hybrid. He built the system because training without direction is wasted effort: strength, endurance and measurable progression in one place.</p></details>
+  </section>
+
+  <section>
+    <h2>Who leads</h2>
+    <div class="card" style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
+      <img src="assets/join/leader-founder.jpg" alt="Rui Bueno, founder of Valhalla Hybrid" style="width:150px;height:150px;object-fit:cover;border-radius:12px">
+      <div style="flex:1;min-width:240px">
+        <h3>Rui Bueno — Founder &amp; Creator</h3>
+        <p>"I built Valhalla Hybrid because training without a system is wasted effort." Hybrid performance coach. Strength, running and conditioning, with measurable progression.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ios">
+    <h2>On iPhone?</h2>
+    <p class="lead" style="margin:0 auto">The iOS version is in development. Join the waitlist so you do not miss the launch — or the next event.</p>
+    <p style="margin-top:16px"><a href="https://www.instagram.com/_u/valhallahybrid">Message @valhallahybrid on Instagram →</a></p>
+  </section>
+
+  <footer>
+    Valhalla Hybrid · Train Unbroken<br>
+    Training content is for informational purposes and does not replace medical or professional advice. Stop the activity if you experience discomfort and seek a healthcare professional when necessary.
+  </footer>
+</div>
+
+<div class="sticky">
+  <a href="https://play.google.com/store/apps/details?id=com.valhallahybr.app&amp;referrer=utm_source%3Dhellweek_lp%26utm_medium%3Dsticky%26utm_campaign%3Dhellweek2027">Download Free — Hell Week Starts Jan 12</a>
+  <small>Free entry · No card required · Android</small>
+</div>
+
+<script>
+  var target = new Date('2027-01-12T11:00:00Z').getTime();
+  function pad(n){return (n<10?'0':'')+n;}
+  function tick(){
+    var diff = Math.max(0, target - Date.now());
+    var d = Math.floor(diff/86400000);
+    var h = Math.floor(diff%86400000/3600000);
+    var m = Math.floor(diff%3600000/60000);
+    var s = Math.floor(diff%60000/1000);
+    document.getElementById('cd-d').textContent = d;
+    document.getElementById('cd-h').textContent = pad(h);
+    document.getElementById('cd-m').textContent = pad(m);
+    document.getElementById('cd-s').textContent = pad(s);
+  }
+  tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
